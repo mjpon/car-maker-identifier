@@ -183,7 +183,8 @@ This is just the beginning! Potential future enhancements:
 
 ## License
 
-MIT License - feel free to use, modify, and distribute.
+MIT License - see [LICENSE](LICENSE).
+The NHTSA AALA reports in data/ and the data derived from them are U.S. government data and keep their own terms; MIT covers the code.
 
 ## Acknowledgments
 
